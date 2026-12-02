@@ -33,7 +33,9 @@ const { t } = useI18n();
 
 <style lang="scss" scoped>
 .c-hero {
-  background-image: linear-gradient(to bottom, rgba(241, 241, 241, 0), #f1f1f1);
+  // Fades back out at the bottom: the light newsletter that used to continue this
+  // grey below the hero was removed (DPO text). Revisit when the newsletter CTA returns.
+  background-image: linear-gradient(to bottom, rgba(241, 241, 241, 0), #f1f1f1 55%, rgba(241, 241, 241, 0));
   margin-bottom: gap(10);
   margin-top: gap(-4);
 

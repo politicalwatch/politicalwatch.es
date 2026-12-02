@@ -4,88 +4,121 @@ title: Política de privacidad
 
 <md-content>
 
-**Political Watch forma parte de la Fundación Salvador Soler (en adelante FSS).**
+Siguiendo los principios de licitud, lealtad y transparencia, ponemos a su disposición la presente Política de Privacidad.
 
-Conforme a la a Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales (en adelante LOPDGDD), y al Reglamento (UE) 2016/679, del Parlamento Europeo y del Consejo, de 27 de abril (“Reglamento General de Protección de Datos” o "RGPD"), esta Política de Privacidad se aplica a los tratamientos de datos de carácter personal que FSS realiza como Responsable, en relación con los datos de los usuarios/as (personas físicas) recabados en cualquiera de la secciones del sitio web.
+## 1. ¿Quién es el responsable del tratamiento de sus datos?
 
-Si no está usted de acuerdo con los términos de esta Política, no acceda ni utilice los Servicios. Esta Política de privacidad no es aplicable a ningún otro producto, servicio o actividad de terceros.
+| | |
+| --- | --- |
+| **Responsable** | Fundación Salvador Soler Mundo Justo |
+| **NIF** | G85959666 |
+| **Domicilio social** | Av del Cardenal Herrera Oria, 63, 3º Izquierda, Fuencarral-El Pardo, 28034 Madrid |
+| **Correo electrónico** | [info@politicalwatch.es](mailto:info@politicalwatch.es) |
+| **Teléfono** | 917314873 |
+| **Delegado de Protección de datos** | [dpo@unmundosalvadorsoler.org](mailto:dpo@unmundosalvadorsoler.org) |
 
-### Responsable del tratamiento de sus datos
+## 2. ¿Con qué finalidad tratamos sus datos personales?
 
-<pre>
-Fundación Salvador Soler
-Avenida Cardenal Herrera Oria 63, 3º Izq. 28034. Madrid.
-Teléfono: 691 691 810
-Fax: 91 735 44 28
-Email: coordinacion@unmundosalvadorsoler.org
-Datos del DPO: GRUPO ADAPTALIA – LEGAL FORMATIVO S.L. legal@grupoadaptalia.es 91 553 34 08
-</pre>
+En Fundación Salvador Soler Mundo Justo, dependiendo de la categoría de interesado de que se trate, tratamos la información que nos facilita con las siguientes finalidades:
 
-### Finalidades del tratamiento de datos
+| Interesados | Finalidades del tratamiento |
+| --- | --- |
+| **Socios/as** | Gestionar la relación profesional, gestionar el envío de información solicitada y/o resolver las consultas planteadas, facilitar ofertas de nuestros servicios de su interés. |
+| **Patronato** | Gestionar la relación profesional con la Fundación. |
+| **Donantes** | Gestionar las donaciones de usuarios. |
+| **Proveedores** | Gestionar la relación comercial y/o profesional. |
+| **Candidatos** | Gestionar el proceso de selección de personal. |
+| **Usuarios web** | Gestionar el análisis de sus datos de navegación |
 
-Sus datos personales se utilizarán con la finalidad genérica de la gestión y administración de la web y, específicamente para:
+## 3. ¿Cuál es la legitimación para el tratamiento de sus datos?
 
-* Para el **envío de nuestro boletín** con información de FSS. Nuestra finalidad es prestarle este servicio, que es gratuito, y enviarle dicho boletín (newsletter) en formato electrónico, siendo la base jurídica el consentimiento del interesado. Una vez que se dé de baja de nuestro boletín no conservaremos sus datos.
-* Para la **gestión y administración de donaciones**, puntuales o recurrentes, a FSS. La finalidad del tratamiento es contabilizar la donación recibida e informar a Hacienda de los beneficios fiscales correspondientes, siendo la base jurídica el cumplimiento de una obligación legal y el interés legítimo. La información recibida sobre la donación la conservaremos durante el plazo legal correspondiente a efectos de contabilidad y fiscalidad.
+La base legal para el tratamiento de sus datos personales, dependiendo de la categoría de interesado de que se trate, puede ser:
 
-No trataremos sus datos personales para ninguna otra finalidad más allá de las descritas anteriormente salvo que venga impuesto por ley o exista algún requerimiento judicial.
+| Interesados | Base legitimación (artículo 6 del RGPD) |
+| --- | --- |
+| **Socios/as** | Art. 6.1.b RGPD: ejecución de un contrato en el que el interesado es parte.<br>Art. 6.1.f RGPD: Interés legítimo (enviar información solicitada, responder a las consultas planteadas…).<br>Art. 6.1.a RGPD: consentimiento del propio interesado (facilitar información de nuestros servicios). |
+| **Patronato** | Art. 6.1.b RGPD: ejecución de un contrato en el que el interesado es parte. |
+| **Donantes** | Tratamiento de sus datos personales para la donación realizada a la Fundación. |
+| **Proveedores** | Art. 6.1.b RGPD: ejecución de un contrato en el que el interesado es parte. |
+| **Candidatos** | Art. 6.1.a RGPD: consentimiento del propio interesado. |
+| **Usuarios web** | Art. 6.1.a RGPD: consentimiento del propio interesado. |
 
-Las solicitudes de información que nos haga llegar requieren que el interesado nos facilite de forma voluntaria los datos necesarios para poder atenderle o prestarle los Servicios. La obligatoriedad o necesidad de facilitarnos esos datos se señalará con un asterisco en los formularios o secciones correspondientes a cada servicio.
+Los datos que le solicitamos son adecuados, pertinentes y estrictamente necesarios y en ningún caso está obligado a facilitárnoslos, pero su no comunicación podrá afectar a la finalidad del servicio o la imposibilidad de prestarlo.
 
-No obstante, el interesado puede libremente negarse a facilitarnos esos datos o, posteriormente, revocar el consentimiento previamente otorgado para tratar sus datos, si bien esa negativa implicará la imposibilidad de que podamos atender su petición o prestarle el servicio que se trate.
+## 4. ¿Por cuánto tiempo conservaremos sus datos personales?
 
-FSS entiende que, al facilitarnos esos datos, el interesado garantiza y se hace responsable de la veracidad, actualidad y exactitud de los mismos y que acepta y consiente expresamente en su tratamiento para las finalidades antes descritas.
+Sus datos, serán conservados el tiempo mínimo necesario para la correcta prestación del servicio ofrecido así como para atender las responsabilidades que se pudieran derivar del mismo y de cualquier otra exigencia legal.
 
-### Duración del tratamiento de datos
+## 5. ¿A qué destinatarios se comunicarán sus datos?
 
-FSS conservará y tratará los datos personales recabados para el envío de información (o boletín, en su caso), desde el momento que el usuario/a presta su consentimiento hasta que solicite, se dé de baja o retire su consentimiento para el tratamiento de datos.
+Fundación Salvador Soler Mundo Justo no comunicará sus datos a ningún tercero, salvo que se informe de ello expresamente.
 
-En el caso de donaciones, se conservarán hasta el momento que desee darse de baja, pero en todo caso se mantendrán según la normativa de referencia.
+Adicionalmente le informamos que determinados datos, en virtud de la normativa vigente o de la relación contractual que mantenga con Fundación Salvador Soler Mundo Justo, podrán ser comunicados a:
 
-### Legitimación del tratamiento de los datos
+- Los bancos y entidades financieras para el cobro de los servicios contratados y/o productos comprados.
+- Administraciones públicas con competencia en los sectores de la actividad de Fundación Salvador Soler Mundo Justo, cuando así lo establezca la normativa vigente.
 
-La base legal para el tratamiento de los datos es la legitimación basada en el consentimiento del interesado prestado para las finalidades anteriormente descritas, que se solicitará en el momento de:
+## 6. ¿Se efectúan transferencias internacionales de los datos?
 
-* de proceder a tratar sus datos
-* de la inclusión de sus datos en nuestros formularios
-* realización de la donación correspondiente
+Fundación Salvador Soler Mundo Justo podría realizar desde este Sitio web transferencias internacionales de datos derivados de la aceptación de las cookies:
 
-El alta en el boletín, como las solicitudes de información, o donaciones que nos haga llegar, requieren que el interesado nos facilite de forma voluntaria los datos necesarios para poder atenderle o prestarle los Servicios. No obstante, el interesado puede libremente negarse a facilitarnos esos datos o, posteriormente, revocar el consentimiento previamente otorgado para tratar sus datos, si bien esa negativa implicará la imposibilidad de que podamos atender su petición o continuar con el registro en nuestra plataforma.
+- Google Llc y Google Ireland Limited transfieren datos a Estados Unidos en base al consentimiento del usuario al aceptar las cookies.
 
-**Posibilidad de retirar el consentimiento**: El usuario/a tiene derecho a retirar el consentimiento en cualquier momento, sin que ello afecte a la licitud del tratamiento basado en el consentimiento previo a su retirada. Asimismo, el usuario/a podrá oponerse en cualquier momento a la recepción de cualquier comunicación electrónica realizada desde FSS.
+Al aceptar las cookies de estas entidades el usuario consiente que sus datos personales que puedan recabarse a través de la carga y lectura de las cookies sean transferidos a Estados Unidos, país en el que se ofrece un nivel de protección equiparable al europeo, solo en aquellas empresas estadounidenses incluidas en la lista de privacidad de datos UE-EE.UU., en el conocido como “Data Privacy Framework” (en adelante, “DPF”). En caso de que las empresas estadounidenses no estén adheridas al DPF, se entenderán que las mismas no garantizan un nivel de protección equiparable al europeo.
 
-Asimismo, en base a la relación contractual trataremos los datos de asociado/a, pudiendo solicitar la baja en cualquier momento y se mantendrán debidamente bloqueados en cumplimiento de la normativa establecida a tal efecto.
+En caso de que el usuario no consienta esta transferencia internacional de datos a Estados Unidos deberá rechazar estas cookies no prestándose ni obteniéndose las funcionalidades o servicios que se ofrecen con estas cookies.
 
-### Destinatarios de cesiones o transferencias
+Puedes informarte de las transferencias a terceros países que, en su caso, realizan los terceros identificados en la [política de cookies](/politica-de-cookies) en sus correspondientes políticas.
 
-Con carácter general, FSS no cederá sus datos personales a terceros salvo que estemos obligados legalmente a ello (Administración Pública relacionada con Hacienda, por ejemplo) o usted nos lo haya autorizado expresamente.
+Por otro lado, y en aras de garantizar la máxima transparencia en relación con el tratamiento de sus datos personales, le informamos de que, en caso de que se suscriba a nuestra newsletter, las comunicaciones electrónicas se gestionarán a través de la plataforma The Rocket Science Group LLC (Mailchimp), proveedor que puede implicar el tratamiento de datos personales desde Estados Unidos.
 
-### Redes sociales
+No obstante, cualquier posible transferencia internacional de datos derivada del uso de dicho servicio se encuentra amparada por el Marco de Privacidad de Datos UE-EE. UU. (Data Privacy Framework o DPF), garantizando la adopción de las salvaguardas adecuadas para asegurar un nivel de protección de los datos personales esencialmente equivalente al exigido por la normativa europea de protección de datos.
 
-FSS dispone de distintas redes sociales (Facebook, Twitter, Youtube, Telegram) para la difusión de contenidos relacionados con su actividad, así como para facilitar a los usuarios/as una vía de contacto. FSS es responsable del tratamiento de los datos de sus seguidores y contactos en las redes sociales.
+## 7. ¿Cuáles son sus derechos cuando nos facilita sus datos?
 
-No obstante, en la medida en que el tratamiento de los datos personales se efectúa en el marco de las redes sociales cuyos proveedores imponen unas reglas de funcionamiento, las obligaciones de FSS se limitarán a aquellos aspectos en los que tiene libertad para actuar. En ningún caso FSS extraerá los datos de las redes sociales, realizará perfiles de sus usuarios o recabará datos personales adicionales relativos a gustos, aficiones o modo de utilización de las redes sociales, sin el consentimiento expreso de los afectados.
+Los derechos de protección de datos que podrán ejercer las personas interesadas, cuando procedan, son:
 
-### Derechos de las personas interesadas
+| Derecho | ¿En qué consiste? |
+| --- | --- |
+| **Derecho de acceso** | Consultar qué datos personales trata el Responsable del Tratamiento. Más información, [aquí](https://www.aepd.es/es/derechos-y-deberes/conoce-tus-derechos/derecho-de-acceso). |
+| **Derecho de rectificación** | Modificar los datos personales que trata el Responsable del Tratamiento cuando sean inexactos, incorrectos o incompletos. Más información, [aquí](https://www.aepd.es/es/derechos-y-deberes/conoce-tus-derechos/derecho-de-rectificacion). |
+| **Derecho de oposición** | Solicitar que Responsable del Tratamiento no trate sus datos personales para algunas finalidades concretas. Más información, [aquí](https://www.aepd.es/es/derechos-y-deberes/conoce-tus-derechos/derecho-de-oposicion). |
+| **Derecho de supresión** | Solicitar que el Responsable del Tratamiento elimine sus datos personales. Más información, [aquí](https://www.aepd.es/es/derechos-y-deberes/conoce-tus-derechos/derecho-de-supresion-al-olvido). |
+| **Derecho de limitación** | Solicitar que el Responsable del Tratamiento limite el tratamiento de sus datos personales. Más información, [aquí](https://www.aepd.es/es/derechos-y-deberes/conoce-tus-derechos/derecho-la-limitacion-del-tratamiento). |
+| **Derecho de portabilidad** | Cuando el tratamiento se efectúe por medios automatizados, recibas tus datos personales en un formato estructurado, de uso común, de lectura mecánica e interoperable, y puedas transmitirlos a otro responsable del tratamiento. Más información, [aquí](https://www.aepd.es/es/derechos-y-deberes/conoce-tus-derechos/derecho-la-portabilidad). |
+| **Derecho a no ser objeto de decisiones individuales automatizadas.** | Este derecho pretende garantizar que no seas objeto de una decisión basada únicamente en el tratamiento de tus datos, incluida la elaboración de perfiles, que produzca efectos jurídicos sobre ti o te afecte significativamente de forma similar. Más información, [aquí](https://www.aepd.es/es/derechos-y-deberes/conoce-tus-derechos/derecho-no-ser-objeto-de-decisiones-individuales). |
+| **Derecho a presentar una reclamación ante la autoridad competente** | Interponer una reclamación contra el Responsable del Tratamiento ante la Agencia Española de Protección de Datos (AEPD) si el Usuario considera que la entidad ha tratado sus datos personales infringiendo la normativa. |
 
-Cualquier persona tiene derecho a obtener confirmación sobre si en FSS se tratan datos personales que le conciernan, o no. En particular, usted puede ejercer ante FSS los siguientes derechos:
+Los/las titulares de los datos personales obtenidos podrán ejercer sus derechos de protección de datos personales dirigiendo una comunicación por escrito al domicilio social de Fundación Salvador Soler Mundo Justo en Av del Cardenal Herrera Oria, 63, 3º Izquierda, Fuencarral-El Pardo, 28034 Madrid o al correo electrónico habilitado a tal efecto: [dpo@unmundosalvadorsoler.org](mailto:dpo@unmundosalvadorsoler.org).
 
-* **Derecho de acceso**: permite al interesado conocer y obtener información sobre sus datos de carácter personal sometidos a tratamiento.
-* **Derecho de rectificación**: permite corregir errores, modificar los datos que resulten ser inexactos o incompletos y garantizar la certeza de la información objeto del tratamiento.
-* **Derecho de supresión**: permite solicitar la eliminación de los datos objeto de tratamiento cuando ya no sean necesarios.
-* **Derecho de oposición**: derecho del interesado a que no se lleve a cabo el tratamiento de sus datos de carácter personal o se cese en el mismo, salvo motivos legítimos o para el ejercicio o defensa de posibles reclamaciones, en cuyo caso los mantendremos bloqueados durante el plazo correspondiente mientras persistan las obligaciones legales.
-* **Derecho de oposición al envío de publicidad y boletines**: Los interesados podrán oponerse al envío de comunicaciones comerciales por parte de FSS.
-* **Limitación del tratamiento**: En determinadas circunstancias, los interesados podrán solicitar la limitación del tratamiento de sus datos, en cuyo caso únicamente se conservarán para el ejercicio o defensa de reclamaciones.
-* **Portabilidad de los datos**: las personas interesadas pueden solicitar recibir los datos que le incumban y que nos haya facilitado o que –siempre que técnicamente sea posible– se los enviemos a otro responsable de tratamiento de su elección, en un formato estructurado de uso común y lectura mecánica.
-* **Derecho a no ser objeto de decisiones individuales automatizadas (incluida la elaboración de perfiles)**: derecho a no ser objeto de una decisión basada en el tratamiento automatizado que produzca efectos o afecte significativamente.
+Puede utilizar los siguientes modelos para realizar sus ejercicios de derechos:
 
-Si desea ejercer alguno de los derechos expuestos, rogamos que nos escriba con todos sus datos, incluyendo su número de DNI, al buzón coordinacion@unmundosalvadorsoler.org o a la dirección postal: Avenida Cardenal Herrera Oria 63, 3º Izq. 28034. Madrid.
+- [Acceso al modelo para ejercitar el derecho de acceso](https://www.aepd.es/es/documento/formulario-derecho-de-acceso.pdf).
+- [Acceso al modelo para ejercitar el derecho de rectificación](https://www.aepd.es/es/documento/formulario-derecho-de-rectificacion.pdf).
+- [Acceso al modelo para ejercitar el derecho de supresión](https://www.aepd.es/es/documento/formulario-derecho-de-supresion.pdf).
+- [Acceso al modelo para ejercitar el derecho de oposición](https://www.aepd.es/es/documento/formulario-derecho-de-oposicion.pdf).
+- [Acceso al modelo para ejercitar el derecho de limitación del tratamiento](https://www.aepd.es/es/documento/formulario-derecho-de-limitacion.pdf).
+- [Acceso al modelo para ejercitar el derecho de portabilidad](https://www.aepd.es/es/documento/formulario-derecho-de-portabilidad.pdf).
+- [Acceso al modelo para ejercitar el derecho a no ser objeto de decisiones individuales automatizadas](https://www.aepd.es/es/documento/formulario-derecho-de-oposicion-decisiones-automatizadas.pdf).
 
-FSS le informa igualmente del derecho que le asiste de presentar una reclamación ante la autoridad de control, la Agencia Española de Protección de Datos, si considera que el tratamiento no se ajusta a la normativa vigente.
+Más información sobre el ejercicio de derechos en la página oficial de la Agencia Española de Protección de Datos (en adelante, “AEPD”), en el [siguiente enlace](https://www.aepd.es/es/derechos-y-deberes/conoce-tus-derechos).
 
----
+## 8. ¿Puedo retirar el consentimiento?
 
-_Política de Privacidad actualizada el 8 de abril de 2021. La presente Política puede sufrir modificaciones para adaptarse a las nuevas realidades jurídicas o necesidades de la organización. FSS anunciará en esta página los cambios introducidos con razonable antelación a su puesta en práctica._
+Usted tiene la posibilidad y el derecho a retirar el consentimiento para cualquier finalidad específica otorgada en su momento, sin que ello afecte a la licitud del tratamiento basado en el consentimiento previo a su retirada.
 
+## 9. ¿Dónde puedo reclamar en el caso de que considere que no se tratan mis datos correctamente?
+
+Si algún interesado considera que sus datos no son tratados correctamente por Fundación Salvador Soler Mundo Justo o que las solicitudes de ejercicio de derechos no han sido atendidas de forma satisfactoria, puede interponer una reclamación ante a la autoridad de protección de datos que corresponda, siendo la Agencia Española de Protección de Datos (AEPD) la indicada en el territorio nacional. Más información en su página web: [www.aepd.es](https://www.aepd.es).
+
+## 10. Seguridad y actualización de sus datos personales
+
+Con el objetivo de salvaguardar la seguridad de sus datos personales, le informamos que ha adoptado todas las medidas de índole técnica y organizativa necesarias para garantizar la seguridad de los datos personales suministrados. Todo ello para evitar su alteración, pérdida, y/o tratamientos o accesos no autorizados, tal como exige la normativa, si bien la seguridad absoluta no existe.
+
+Es importante que, para que podamos mantener sus datos personales actualizados, nos informe siempre que se produzca una modificación de los mismos.
+
+## 11. Confidencialidad
+
+Fundación Salvador Soler Mundo Justo le informa que sus datos serán tratados con el máximo celo y confidencialidad por todo el personal que intervenga en cualquiera de las fases del tratamiento. No cederemos ni comunicaremos a ningún tercero sus datos, excepto en los casos legalmente previstos, o salvo que el interesado nos hubiera autorizado expresamente.
 
 </md-content>

@@ -47,8 +47,6 @@ alliances:
 
 <hero></hero>
 
-<newsletter light></newsletter>
-
 <banner
   bg="/images/bgbanner.jpg"
   title="The democracy we deserve"
