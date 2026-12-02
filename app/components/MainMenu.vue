@@ -21,7 +21,7 @@
         :key="l.code"
         class="c-menu__item c-menu__item--lang"
       >
-        <NuxtLink :to="switchLocalePath(l.code)">
+        <NuxtLink :to="switchLocalePath(l.code)" @click="localeCookie = l.code">
           <icon-lang /> {{ l.code }}
         </NuxtLink>
       </li>
@@ -39,6 +39,14 @@ const { active } = defineProps({
 
 const { t, locale, locales } = useI18n();
 const switchLocalePath = useSwitchLocalePath();
+
+// Remembers a language the user picked, so "/" doesn't redirect them by browser
+// language again (see middleware/locale-redirect.global.ts). Only written on this
+// explicit choice, which keeps it a technical cookie.
+const localeCookie = useCookie("i18n_redirected", {
+  maxAge: 60 * 60 * 24 * 365,
+  sameSite: "lax",
+});
 
 const availableLocales = computed(() =>
   locales.value.filter((l) => l.code !== locale.value)
