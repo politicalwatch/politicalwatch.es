@@ -131,8 +131,10 @@ export default defineNuxtConfig({
     // 6-month consent expiry (AEPD guidance) instead of the 1-year default
     cookieExpiryOffsetMs: 1000 * 60 * 60 * 24 * 180,
     barPosition: "bottom-left",
-    // The footer "Configurar cookies" link reopens the panel instead of a floating button
-    isControlButtonEnabled: false,
+    // Floating cookie button (shown once a choice is made) to reopen the panel from any
+    // page, as the DPO recommends. The footer "Configurar cookies" link stays too.
+    isControlButtonEnabled: true,
+    controlButtonPosition: "bottom-left",
     // The panel's "Rechazar todo" otherwise stores no decision, so the banner
     // comes back on the next visit. This makes it save the rejection like the banner's "Rechazar".
     declineAllAcceptsNecessary: true,
@@ -177,6 +179,10 @@ export default defineNuxtConfig({
       checkboxDisabledBackground: "#eaeaea",
       checkboxDisabledCircleBackground: "#fff",
       focusRingColor: "#e50047",
+      controlButtonBackground: "#fff",
+      controlButtonIconColor: "#172844",
+      controlButtonHoverBackground: "#e50047",
+      controlButtonIconHoverColor: "#fff",
     },
     // One entry per category (not per cookie), so new cookies or services only extend
     // a category's `targetCookieIds`. Plugin ids: app/plugins/cookie-consent.client.ts.
