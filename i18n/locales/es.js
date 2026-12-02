@@ -125,10 +125,10 @@ export default {
       buttonLink: "Visitar",
     },
     cookies: {
-      message:
-        "Usamos Google Analytics para conocer el impacto de nuestros proyecto e investigaciones en el ecosistema digital, con el objetivo de seguir mejorando y adaptándonos a un mundo cada vez más cambiante. Con este formulario te solicitamos tu consentimiento de uso.",
-      accept: "Aceptar",
-      reject: "Rechazar",
+      settings: "Configurar cookies",
+      bannerTitle: "Cookies",
+      bannerDescription:
+        "Usamos cookies propias, necesarias para el funcionamiento del sitio, y cookies analíticas propias y de terceros para conocer el impacto de nuestros proyectos e investigaciones y seguir mejorando. Las analíticas solo se activan si las aceptas. Puedes aceptarlas, rechazarlas o configurarlas, y cambiar de opinión cuando quieras desde el pie de página. Más información en nuestra",
     },
     search: {
       placeholder: "Buscar...",

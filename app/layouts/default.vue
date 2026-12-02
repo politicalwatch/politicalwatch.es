@@ -6,7 +6,16 @@
         <slot />
         <Newsletter />
         <MainFooter />
-        <Cookies />
+        <CookieControl :locale="locale">
+          <!-- Replaces the module's banner text to say whose cookies they are and link the policy (DPO review) -->
+          <template #bar>
+            <h2>{{ t("blocks.cookies.bannerTitle") }}</h2>
+            <p>
+              {{ t("blocks.cookies.bannerDescription") }}
+              <NuxtLinkLocale to="/politica-de-cookies">{{ t("pages.cookies.title") }}</NuxtLinkLocale>.
+            </p>
+          </template>
+        </CookieControl>
       </Body>
     </Html>
   </div>
@@ -14,7 +23,7 @@
 
 <script setup>
 const route = useRoute();
-const { t } = useI18n();
+const { t, locale } = useI18n();
 const head = useLocaleHead({
   dir: true,
   seo: true,

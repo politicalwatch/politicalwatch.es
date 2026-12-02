@@ -125,10 +125,10 @@ export default {
       buttonLink: "Visit",
     },
     cookies: {
-      message:
-        "We use Google Analytics to know the impact of our projects and investigations in the digital ecosystem, with the aim to continue improving and adapting in an increasingly changing world. With this form we ask you your consent to use it.",
-      accept: "Accept",
-      reject: "Reject",
+      settings: "Cookie settings",
+      bannerTitle: "Cookies",
+      bannerDescription:
+        "We use our own cookies, needed for the site to work, and our own and third-party analytics cookies to understand the impact of our projects and investigations and keep improving. Analytics cookies are only turned on if you accept them. You can accept, reject or configure them, and change your mind at any time from the footer. More information in our",
     },
     search: {
       placeholder: "Search...",

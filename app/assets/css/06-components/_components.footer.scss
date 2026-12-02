@@ -88,4 +88,21 @@
       margin: gap(1) 0;
     }
   }
+
+  // Looks like the footer links, but it opens the cookie panel
+  &__cookie-settings {
+    appearance: none;
+    background: none;
+    border: 0;
+    padding: 0;
+    font: inherit;
+    color: $white;
+    font-weight: bold;
+    text-decoration: underline;
+    cursor: pointer;
+
+    &:hover {
+      text-decoration: none;
+    }
+  }
 }

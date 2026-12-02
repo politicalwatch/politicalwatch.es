@@ -56,7 +56,11 @@
         Political Watch © {{ new Date().getFullYear() }} -
         <a href="/aviso-legal">{{ t("pages.legal.title") }}</a> -
         <a href="/politica-de-privacidad">{{ t("pages.privacy.title") }}</a> -
-        <a href="/politica-de-cookies">{{ t("pages.cookies.title") }}</a>
+        <a href="/politica-de-cookies">{{ t("pages.cookies.title") }}</a> -
+        <!-- Lets visitors withdraw or give consent after the first choice. -->
+        <button type="button" class="c-footer__cookie-settings" @click="isModalActive = true">
+          {{ t("blocks.cookies.settings") }}
+        </button>
       </p>
       <p>
         {{ t("global.developedBy") }} -
@@ -74,4 +78,5 @@ import instagram from "@/assets/images/icon-instagram.svg?component";
 import github from "@/assets/images/icon-github.svg?component";
 
 const { t } = useI18n();
+const { isModalActive } = useCookieControl();
 </script>

@@ -1,14 +1,69 @@
-.c-cookies {
-  position: fixed;
-  background: $white;
-  bottom: 0;
-  left: 0;
-  width: 100%;
-  padding: gap(3);
-  z-index: 2;
-  border-top: $border-width solid $primary;
+/* ==========================================================================
+   #COOKIES (nuxt-cookie-control)
+   Colours come from `cookieControl.colors` in nuxt.config; this only swaps the
+   module's Arial and default buttons for the site's type and button style.
+   Scoped under .cookieControl because the module stylesheet loads after this one.
+   ========================================================================== */
 
-  p {
-    margin-top: 0;
+.cookieControl .cookieControl__Bar,
+.cookieControl .cookieControl__Modal > div,
+.cookieControl h2 {
+  font-family: $font-primary;
+}
+
+.cookieControl .cookieControl__Bar {
+  border-top: $border-width solid $primary;
+  box-shadow: 0 10px 30px rgba($brand, 0.2);
+}
+
+.cookieControl .cookieControl__Bar h2,
+.cookieControl .cookieControl__ModalContent h2 {
+  font-family: $font-secondary;
+  font-weight: 800;
+  color: $brand;
+}
+
+.cookieControl .cookieControl__Bar p {
+  font-size: rem(14px);
+  line-height: 1.6;
+}
+
+.cookieControl .cookieControl__ModalContent {
+  /* The module forces `scroll`, which leaves an empty scrollbar gutter */
+  overflow-y: auto;
+}
+
+.cookieControl .cookieControl__ModalContent a {
+  color: $primary;
+  text-decoration: underline;
+}
+
+.cookieControl .cookieControl__Bar button,
+.cookieControl .cookieControl__ModalButtons button {
+  font-family: $font-secondary;
+  font-size: rem(14px);
+  font-weight: bold;
+  text-transform: uppercase;
+  padding: gap(1) gap(2);
+}
+
+// Cookie banner link to the policy, and the "siguiente enlace" button in the policy page
+.cookieControl .cookieControl__Bar p a {
+  color: $primary;
+  text-decoration: underline;
+}
+
+.c-cookie-settings-link {
+  appearance: none;
+  background: none;
+  border: 0;
+  padding: 0;
+  font: inherit;
+  color: $primary;
+  text-decoration: underline;
+  cursor: pointer;
+
+  &:hover {
+    text-decoration: none;
   }
 }
