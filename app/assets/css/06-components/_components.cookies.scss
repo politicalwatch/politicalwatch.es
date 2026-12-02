@@ -28,6 +28,12 @@
   line-height: 1.6;
 }
 
+// The module stacks text and buttons with `align-items: flex-end`, which pushed the
+// text (capped at 400px, narrower than the button row) to the right, leaving a gap on its left
+.cookieControl .cookieControl__BarContainer {
+  align-items: stretch;
+}
+
 .cookieControl .cookieControl__ModalContent {
   /* The module forces `scroll`, which leaves an empty scrollbar gutter */
   overflow-y: auto;
