@@ -106,6 +106,8 @@ export default {
     team: {
       title: "Equipo",
       return: "Ir a equipo",
+      former: "Formó parte del equipo",
+      formerUntil: "Formó parte del equipo hasta {year}",
     },
     advisors: {
       title: "Asesoras/es",

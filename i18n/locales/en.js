@@ -106,6 +106,8 @@ export default {
     team: {
       title: "Team",
       return: "Go to team",
+      former: "Former team member",
+      formerUntil: "Team member until {year}",
     },
     advisors: {
       title: "Advisors",

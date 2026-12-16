@@ -50,6 +50,8 @@ const teamSchema = z.object({
   github: z.string().optional(),
   linkedin: z.string().optional(),
   order: z.number().optional(),
+  former: z.boolean().optional(),
+  leftAt: z.number().optional(),
 });
 
 const projectsSchema = z.object({

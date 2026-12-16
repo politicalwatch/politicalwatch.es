@@ -16,14 +16,24 @@
         />
       </div>
       <div class="c-member__info">
+        <p v-if="member.former" class="c-member__info-former">
+          {{
+            member.leftAt
+              ? t("blocks.team.formerUntil", { year: member.leftAt })
+              : t("blocks.team.former")
+          }}
+        </p>
         <h1 class="c-member__info-name">
           {{ member.name }}
         </h1>
         <p class="c-member__info-position">
           {{ member.position }}
         </p>
-        <div class="c-member__info__contact">
-          <p class="c-member__info__contact-email">
+        <div
+          class="c-member__info__contact"
+          :class="{ 'c-member__info__contact--former': member.former }"
+        >
+          <p v-if="!member.former" class="c-member__info__contact-email">
             <a :href="`mailto:${member.email}`">{{ member.email }}</a>
           </p>
           <ul class="c-member__info__contact-social">
@@ -100,6 +110,18 @@ useSeoMeta({
   }
 
   &__info {
+    &-former {
+      font-family: $font-secondary;
+      font-size: rem(14px);
+      font-weight: bold;
+      line-height: 1.14;
+      color: $white;
+      background-color: $brand;
+      padding: gap(0.5) gap(1);
+      display: inline-block;
+      margin: 0 0 gap(3) 0;
+    }
+
     &-name {
       color: $brand;
       margin-top: -1rem;
@@ -136,6 +158,11 @@ useSeoMeta({
         @media (min-width: $sm) {
           justify-self: end;
         }
+      }
+
+      // Former members have no email, so social links take its place on the left
+      &--former &-social {
+        justify-self: start;
       }
     }
 

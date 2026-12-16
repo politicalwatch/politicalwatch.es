@@ -72,13 +72,13 @@ const { t } = useI18n();
 const routeLocale = useRouteLocale();
 const teamCollection = `team_${routeLocale}` as 'team_es' | 'team_en';
 
-const { data: team } = await useAsyncData(`team-${routeLocale}-${teamLimit ?? 'all'}`, () => {
-  let query = queryCollection(teamCollection)
-    .order("order", "ASC");
+const { data: team } = await useAsyncData(`team-${routeLocale}-${teamLimit ?? 'all'}`, async () => {
+  // Former members keep their profile page (e.g. as blog authors) but are not listed
+  const members = (await queryCollection(teamCollection)
+    .order("order", "ASC")
+    .all()).filter(member => !member.former);
 
-  if (teamLimit) query = query.limit(teamLimit);
-
-  return query.all();
+  return teamLimit ? members.slice(0, teamLimit) : members;
 });
 
 // Strip locale prefix from Content v3 paths for each team member
