@@ -2,7 +2,7 @@
 name: "Celia Zafra"
 slug: 'celia-zafra'
 avatar: "/images/team/celia-zafra.jpg"
-position: "Responsable de comunicación"
+position: "Directora de comunicación"
 email: "celia.zafra@politicalwatch.es"
 web: ""
 twitter: ""
