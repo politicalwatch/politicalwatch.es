@@ -62,10 +62,6 @@
           {{ t("blocks.cookies.settings") }}
         </button>
       </p>
-      <p>
-        {{ t("global.developedBy") }} -
-        <a target="_blank" href="http://ungrynerd.com">UNGRYNERD</a>
-      </p>
     </div>
   </footer>
 </template>

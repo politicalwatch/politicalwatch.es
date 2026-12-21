@@ -1,7 +1,6 @@
 export default {
   global: {
     menuToggle: "Menú",
-    developedBy: "Diseño y desarrollo",
     shareLabel: "Compartir",
     filtersLabel: "Filtrar",
     nextLabel: "Siguiente",
